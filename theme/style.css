@@ -21,6 +21,13 @@
   font-style: normal;
   font-display: swap;
 }
+@font-face {
+  font-family: "Latin Modern Math";
+  src: url("/theme/latinmodern-math.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 
 :root {
   --m-bg: #15131f;
@@ -116,6 +123,26 @@ blockquote {
   padding: 4px 16px;
 }
 mark { background: color-mix(in srgb, var(--m-tertiary) 30%, transparent); color: var(--m-text); }
+math {
+  font-family: "Latin Modern Math", math;
+  font-size: 1.15em;
+  font-weight: 400;
+  font-style: normal;
+}
+.math-block, .math.block {
+  display: block;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.55em 0;
+  text-align: center;
+}
+math[display="block"] {
+  display: block math;
+  width: fit-content;
+  margin-inline: auto;
+  overflow: visible;
+  padding: 0;
+}
 .embed { background: var(--m-card); border-color: var(--m-line); border-left-color: var(--m-tertiary); border-radius: var(--radius-md); }
 .attachment { border-radius: var(--radius-md); }
 tr:nth-child(even) { background: var(--m-bg-low); }

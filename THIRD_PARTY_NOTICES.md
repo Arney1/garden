@@ -42,6 +42,7 @@ match, and a separately modified runtime also needs its modified source provided
 | Pygments 2.21.0 | Highlighted code and generated stylesheet rules | [BSD-2-Clause](licenses/pygments/LICENSE.txt), [authors](licenses/pygments/AUTHORS.txt) |
 | KaTeX 0.16.45 | Build-time MathML rendering from the pinned exporter bundle; also present in the raw export | [MIT](licenses/katex/LICENSE.txt) |
 | Nunito, Itim, Sacramento | Self-hosted Dusk theme fonts, Latin subsets | [Nunito OFL](licenses/nunito/OFL.txt), [Itim OFL](licenses/itim/OFL.txt), [Sacramento OFL](licenses/sacramento/OFL.txt) |
+| Latin Modern Math 1.959 | Self-hosted MathML OpenType math font | [GUST Font License](licenses/latin-modern-math/GUST-FONT-LICENSE.txt) |
 
 The generated site includes the exporter's original browser code, rendered
 content, and Pygments stylesheet output. It does not ship KaTeX, Python packages,

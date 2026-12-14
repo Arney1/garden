@@ -22,5 +22,14 @@
     "sha256": "2fcd867d2812578d001b0eca921848e24de91d01986f26e038be374ec7c5cfd2",
     "license_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/sacramento/OFL.txt",
     "license_sha256": "2e2cb5a98da665f2ab82a9fd01fb18c2337f845761b0c163f690ed65f3b94677"
+  },
+  {
+    "family": "Latin Modern Math",
+    "file": "theme/latinmodern-math.woff2",
+    "source": "https://mirrors.ctan.org/fonts/lm-math/opentype/latinmodern-math.otf",
+    "source_otf_sha256": "6075562b771f8b82f0c179e363389684f2dd09de30038269e2628e504bd7be0f",
+    "sha256": "786490336948c56d7a9f59b2e690c2fc3cf0dad50b03400902629c0d1dfc1bd6",
+    "license_source": "https://www.gust.org.pl/fonts/licenses/GUST-FONT-LICENSE.txt",
+    "license_sha256": "5eb61bb836bb1845ef668717cb15b382e997748ce2629e4388cc5e4c3fa4e433"
   }
 ]
